@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+opencv-contrib-python
+numpy==1.26.4
+python-multipart
+ultralytics
